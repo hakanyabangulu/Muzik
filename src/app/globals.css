@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --color-ink: #f4efe6;
+  --color-muted: #b9a99a;
+  --color-gold: #e8b86d;
+  --color-gold-fg: #1a140c;
+  --color-teal: #5eead4;
+  --color-panel: #161210;
+  --color-line: #3a3028;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(1100px 520px at 8% -12%, rgba(232, 184, 109, 0.14), transparent 55%),
+    radial-gradient(800px 420px at 100% 0%, rgba(94, 234, 212, 0.07), transparent 50%),
+    #0c0a09;
+  color: var(--color-ink);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a3028;
+  border-radius: 99px;
+}
