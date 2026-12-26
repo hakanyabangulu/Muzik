@@ -27,7 +27,6 @@ Thumbs.db
 
 # local environment files
 .env*
-!.env*.example
 
 # debug
 npm-debug.log*
